@@ -97,6 +97,6 @@ The objective of this project is to build an intelligent voice-based AI assistan
  Swargam Sowmya
  
 git clone https://github.com/sowmyaswargam/AI_Call_Agent.git
-*Venkata Satya Sai Vijaya Lakshmi Bandaru*
 
-GitHub: [Bandaruvijayalakshmi49](https://github.com/Bandaruvijayalakshmi49)
+
+GitHub: [sowmyaswargam](https://github.com/sowmyaswargam/AI_Call_Agent.git)
